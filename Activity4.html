@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Promises</title>
+    </head>
+
+
+    <body>
+
+        <script>
+
+            let orderPizza = new Promise((resolve, reject) => {
+                let pizzaAvailable = true;
+
+                if(pizzaAvailable){
+                    resolve("Pizza is ready!")
+                } else {
+                    reject("Pizza is not Available.")
+                }
+            });
+
+            orderPizza
+            .then((message) => {
+                console.log("Success:", message);
+            })  
+            .catch ((error) => {
+                console.log("Error:", error);
+            })
+        </script>
+    </body>
+</html>
